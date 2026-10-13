@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Super Blind</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <main class="box">
+      <h1>Super Blind</h1>
+      <p>Search the visitor catalog. Some records contain fields that are not shown here.</p>
+
+      <form action="/search" method="get">
+        <label for="query">Catalog search</label>
+        <div class="search-row">
+          <input id="query" name="q" value="{{ term }}" autocomplete="off" autofocus>
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      {% if error %}
+      <p class="message error" aria-live="polite">{{ error }}</p>
+      {% endif %}
+
+      {% if records is not none %}
+        {% if records %}
+        <p class="result-count" aria-live="polite">{{ records|length }} matching record{% if records|length != 1 %}s{% endif %}.</p>
+        <div class="results">
+          {% for record in records %}
+          <article>
+            <h2>{{ record["name"] }}</h2>
+            <p>{{ record["description"] }}</p>
+          </article>
+          {% endfor %}
+        </div>
+        {% else %}
+        <p class="message" aria-live="polite">No matching records.</p>
+        {% endif %}
+      {% endif %}
+
+      <p class="hint">Catalog service · some searches may take a moment · 2026</p>
+    </main>
+  </body>
+</html>

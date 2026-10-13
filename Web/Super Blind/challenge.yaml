@@ -1,0 +1,27 @@
+title: Super Blind
+description: >
+  The catalog search looks harmless, and a filter is watching your input. Some
+  record fields are private. Can you try leaking them? 
+difficulty: medium
+authors:
+- Abdullah Hamdan
+categories:
+- web
+flag_format_prefix: "InIt{"
+flags: "bl1nd_sql_1nj3ct10n_g0brrrrr!@#"
+service:
+  type: website
+  image: ./container
+  internal_port: 3000
+  external_port: 3004
+downloadable_files:
+- public/README.md
+challenge_id: 3e9c7f83-8155-4b27-caf9-6f4c4c5f08e3
+spec: 0.0.1
+human_metadata:
+  event_name: Init CTF
+  event_url: https://hackersinindia.com/init-ctf
+score: 250
+custom:
+  publish: true
+  ctf_url: https://hackersinindia.com/init-ctf

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Super Pickle</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <main>
+      <h1>Super Pickle</h1>
+      <p>I just made a super pickle web app. The question is can you solve it?</p>
+      <p>Enter your Base64-encoded pickle below.</p>
+
+      <form method="post">
+        <label for="payload">Base64 pickle</label>
+        <textarea id="payload" name="payload" rows="9" maxlength="8192" spellcheck="false" required>{{ request.form.get('payload', '') }}</textarea>
+        <button type="submit">Inspect object</button>
+      </form>
+
+      {% if error %}
+      <section class="message error" aria-live="polite">
+        <h2>Rejected</h2>
+        <code>{{ error }}</code>
+      </section>
+      {% endif %}
+
+      {% if result is not none %}
+      <section class="message result" aria-live="polite">
+        <h2>Decoded value</h2>
+        <pre>{{ result }}</pre>
+      </section>
+      {% endif %}
+
+    </main>
+  </body>
+</html>

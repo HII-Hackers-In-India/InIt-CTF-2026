@@ -1,0 +1,1 @@
+This chall is blackbox.

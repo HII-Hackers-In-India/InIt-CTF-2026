@@ -1,0 +1,21 @@
+title: Weird sound
+description: >
+  Every heard of spectrum analyzer? Wrap the answer in InIt{}
+difficulty: easy
+authors:
+- Abdullah Hamdan
+categories:
+- misc
+flag_format_prefix: "InIt{"
+flags: "W0ah_Y0u_S33_M3!"
+downloadable_files:
+- public/audio.wav
+challenge_id: 5a1e9ba5-a375-4d49-efc1-8b6e6e7f10a5
+spec: 0.0.1
+human_metadata:
+  event_name: Init CTF
+  event_url: https://hackersinindia.com/init-ctf
+score: 100
+custom:
+  publish: true
+  ctf_url: https://hackersinindia.com/init-ctf

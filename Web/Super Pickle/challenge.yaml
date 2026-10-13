@@ -1,0 +1,27 @@
+title: Super Pickle
+description: >
+  I just made a Super Pickle. What is so special about Pickle that people keep telling me to avoid it? 
+  
+difficulty: medium
+authors:
+- Abdullah Hamdan
+categories:
+- web
+flag_format_prefix: "InIt{"
+flags: "Un1c0d3_P1ckl3_Byp4ss"
+service:
+  type: website
+  image: ./container
+  internal_port: 3000
+  external_port: 3001
+downloadable_files:
+- public/README.md
+challenge_id: 2d8b6e72-7044-4a16-b9f8-5e3b3b4e07d2
+spec: 0.0.1
+human_metadata:
+  event_name: Init CTF
+  event_url: https://hackersinindia.com/init-ctf
+score: 200
+custom:
+  publish: true
+  ctf_url: https://hackersinindia.com/init-ctf

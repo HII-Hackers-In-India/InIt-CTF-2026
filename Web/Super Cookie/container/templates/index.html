@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Super Cookie</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="box">
+      <h1>Super Cookie</h1>
+      <p>A small collection of stories from around the office. The administrator archive is restricted to authorized staff.</p>
+      <hr>
+      {% for story in stories %}
+      <div class="story">
+        <h2>{{ story.title }}</h2>
+        <p>{{ story.text }}</p>
+      </div>
+      {% endfor %}
+      <hr>
+      <small>Super Cookie story archive, 2026.</small>
+    </div>
+  </body>
+</html>
