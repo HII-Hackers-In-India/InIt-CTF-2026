@@ -1,0 +1,17 @@
+Where Am I?
+
+You work in the police IT cell. Late last night, a man was kidnapped. Minutes before his phone died, he managed to send a single photograph. No message, no location, nothing else. The kidnappers took him to the place in this picture, and the phone is now off, so it can’t be traced.
+
+The investigating team needs to know where to send help, and they need it before the next shift change. Study the photo, work out the city and the country, and add the time standard that place follows while daylight saving time is in effect, so the rescue team can sync its clocks with the local authorities.
+
+Flag format: init{CITY_COUNTRY_TIMEZONE}
+Use capital letters inside the braces, with words separated by underscores. For the time standard, use its standard abbreviation.
+
+Hints:
+“The structure was built to carry water across the city. Once you have the country, the last part of the flag is its time standard, so check whether daylight saving applies.”
+“The last part of the flag is not a place. It’s the abbreviation of the time standard the region follows, and the season changes which abbreviation is correct.”
+
+<img width="950" height="585" alt="preview" src="https://github.com/user-attachments/assets/c20deb88-78cd-40e4-8ecc-5fde2b832eac" />
+
+FLAG: 
+init{PERUGIA_ITALY_CEST}
