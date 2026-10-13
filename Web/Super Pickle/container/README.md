@@ -11,7 +11,8 @@
 
 ## Description
 
-I just made a Super Pickle. The question is can you solve it?
+I just made a Super Pickle. What is so special about Pickle that people keep
+telling me to avoid it?
 
 ## Run with Docker
 

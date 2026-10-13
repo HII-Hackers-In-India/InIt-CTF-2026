@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 
 LABEL org.opencontainers.image.title="Super Blind" \
-      org.opencontainers.image.description="A boolean-blind SQL injection challenge with an input filter."
+      org.opencontainers.image.description="The catalog search looks harmless, and a filter is watching your input. Some record fields are private. Can you try leaking them?"
 
 WORKDIR /app
 COPY requirements.txt ./

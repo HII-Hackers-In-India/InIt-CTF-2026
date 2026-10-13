@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 
 LABEL org.opencontainers.image.title="Super Pickle" \
-      org.opencontainers.image.description="I just made a super pickle web app. The question is can you solve it?"
+      org.opencontainers.image.description="I just made a Super Pickle. What is so special about Pickle that people keep telling me to avoid it?"
 
 WORKDIR /app
 COPY requirements.txt ./
