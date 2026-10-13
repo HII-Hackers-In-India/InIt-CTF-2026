@@ -12,8 +12,8 @@
 ## Description
 
 A small office story archive with an administrator area that is restricted to
-authorized staff. The cookie is unsafe somewhere, but can I really get the
-admin access just because the cookie is weak?
+authorized staff. The cookie is unsafe somewhere, but can I really get admin
+access if the cookie is unsafe?
 
 
 ## Run with Docker

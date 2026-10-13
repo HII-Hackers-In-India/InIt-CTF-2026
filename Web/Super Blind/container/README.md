@@ -9,10 +9,8 @@
 
 ## Description
 
-The catalog search endpoint uses a keyword filter that also blocks obvious
-`CASE`-based payloads, but the database query is still built unsafely. The
-hidden record has a private field that is never displayed. Find a reliable
-true/false signal and recover the flag.
+The catalog search looks harmless, and a filter is watching your input. Some
+record fields are private. Can you try leaking them?
 
 ## Run with Docker
 
