@@ -9,7 +9,9 @@ P.S. I never stop pushing my work out there.
 Patrick knows the message is meant for him. Help him search for this username online, follow the trail Red John left behind, and find the flag.
 
 
-SOLUTION:
+LINKS:
 https://github.com/rEdJ0Hn203/rEdJ0Hn
 https://medium.com/@harshagarwal200617/the-man-who-drank-tea-and-forgot-to-be-angry-b8e7d4ad4844
+
+
 init{th3_truth_w4s_1n_th3_w4t3r}
