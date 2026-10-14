@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Super Cookie</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="box">
+      <h1>Super Cookie</h1>
+      <p>A small office story archive with an administrator area that is restricted to authorized staff. The cookie is unsafe somewhere, but can I really get admin access if the cookie is unsafe?</p>
+      <hr>
+      {% for story in stories %}
+      <div class="story">
+        <h2>{{ story.title }}</h2>
+        <p>{{ story.text }}</p>
+      </div>
+      {% endfor %}
+      <hr>
+      <small>Super Cookie story archive, 2026.</small>
+    </div>
+  </body>
+</html>

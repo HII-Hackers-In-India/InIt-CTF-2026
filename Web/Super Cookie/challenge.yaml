@@ -1,0 +1,28 @@
+title: Super Cookie
+description: >
+  A small office story archive with an administrator area that is restricted to
+  authorized staff. The cookie is unsafe somewhere, but can I really get admin access if the cookie is unsafe?
+
+difficulty: easy
+authors:
+- Abdullah Hamdan
+categories:
+- web
+flag_format_prefix: "InIt{"
+flags: "C00k1e_F0rg3ry_1s_Sup3r"
+service:
+  type: website
+  image: ./container
+  internal_port: 3000
+  external_port: 3000
+downloadable_files:
+- public/README.md
+challenge_id: 1c7a5d61-6f33-4f05-a8e7-4d2a2a3df6c1
+spec: 0.0.1
+human_metadata:
+  event_name: Init CTF
+  event_url: https://hackersinindia.com/init-ctf
+score: 100
+custom:
+  publish: true
+  ctf_url: https://hackersinindia.com/init-ctf

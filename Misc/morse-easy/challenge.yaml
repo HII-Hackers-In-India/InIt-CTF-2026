@@ -1,0 +1,21 @@
+title: Beepy
+description: >
+  What is this weird beep beeeeeep sound? Wrap the answer in InIt{}
+difficulty: easy
+authors:
+- Abdullah Hamdan
+categories:
+- misc
+flag_format_prefix: "InIt{"
+flags: "B33PY_M0RS3_1S_C00L"
+downloadable_files:
+- public/audio.wav
+challenge_id: 4f0d8a94-9266-4c38-dbe0-7a5d5d6f09f4
+spec: 0.0.1
+human_metadata:
+  event_name: Init CTF
+  event_url: https://hackersinindia.com/init-ctf
+score: 100
+custom:
+  publish: true
+  ctf_url: https://hackersinindia.com/init-ctf

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Super Cookie — Admin Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="box">
+      <h1>Admin Login</h1>
+      {% if is_admin %}
+        <p>Welcome, {{ username }}.</p>
+        <p>Admin panel unlocked.</p>
+        <div class="flag">{{ flag }}</div>
+      {% else %}
+        <p>You are currently browsing as: <b>{{ username }}</b></p>
+        {% if error %}<p class="error">{{ error }}</p>{% endif %}
+        <form method="post">
+          <label for="username">Username</label>
+          <input id="username" name="username" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required>
+          <button type="submit">login</button>
+        </form>
+      {% endif %}
+      <p><a href="/">back to stories</a></p>
+    </div>
+  </body>
+</html>
