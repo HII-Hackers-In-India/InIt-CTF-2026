@@ -1,4 +1,4 @@
-Name: Two Layers Category: Crypto Difficulty: Easy Points: 100 Flag type: Static, case-sensitive Flag: init{r0t_th3n_b64_1s_n0t_s3cur1ty}
+Name: Two Layers Category: Crypto Difficulty: Easy, case-sensitive Flag: init{r0t_th3n_b64_1s_n0t_s3cur1ty}
 
 Description: We intercepted this string from a careless admin. He swore he'd "double-encoded it for safety." Prove him wrong.
 
