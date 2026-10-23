@@ -8,4 +8,6 @@ Start with the account: @not_so_soon_
 
 Read everything. Not every message is meant to be seen at first glance.
 
+solution:
+flag: init{n0t_s0_s00n_but_f0und_1t}
 https://www.instagram.com/not_so_soon_/
