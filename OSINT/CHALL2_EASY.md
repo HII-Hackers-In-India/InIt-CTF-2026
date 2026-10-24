@@ -4,7 +4,7 @@ You work in the police IT cell. Late last night, a man was kidnapped. Minutes be
 
 The investigating team needs to know where to send help, and they need it before the next shift change. Study the photo, work out the city and the country, and add the time standard that place follows while daylight saving time is in effect, so the rescue team can sync its clocks with the local authorities.
 
-Flag format: init{CITY_COUNTRY_TIMEZONE}
+Flag format: InIt{CITY_COUNTRY_TIMEZONE}
 Use capital letters inside the braces, with words separated by underscores. For the time standard, use its standard abbreviation.
 
 Hints:
@@ -14,4 +14,4 @@ Hints:
 <img width="950" height="585" alt="preview" src="https://github.com/user-attachments/assets/c20deb88-78cd-40e4-8ecc-5fde2b832eac" />
 
 FLAG: 
-init{PERUGIA_ITALY_CEST}
+InIt{PERUGIA_ITALY_CEST}
