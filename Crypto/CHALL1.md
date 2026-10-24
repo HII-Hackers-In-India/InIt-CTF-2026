@@ -2,9 +2,8 @@ Name: Two Layers Category: Crypto Difficulty: Easy, case-sensitive Flag: init{r0
 
 Description: We intercepted this string from a careless admin. He swore he'd "double-encoded it for safety." Prove him wrong.
 
-dmF2Z3tlMGdfZ3UzYV9vNjRfMWZfYTBnX2YzcGhlMWdsfQ==
-
-Flag format: init{...}
+VmFWZ3tlMGdfZ3UzYV9vNjRfMWZfYTBnX2YzcGhlMWdsfQ==
+Flag format: InIt{...}
 
 Hints:
 
@@ -15,4 +14,4 @@ The second layer is one of the oldest ciphers there is. It shifts every letter b
 solution:
 
 Base64-decode the string: vaqg{e0g_...}
-ROT13 the result: init{r0t_th3n_b64_1s_n0t_s3cur1ty}
+ROT13 the result: InIt{r0t_th3n_b64_1s_n0t_s3cur1ty}
