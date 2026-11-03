@@ -19,5 +19,5 @@ Using the provided outer_wordlist.txt and john the ripper, users will crack the 
 6. Final PDF has the flag.
 
 
-Flag: InIt{j0urney_4cr0ss_1ndia}
+Flag: `InIt{j0urney_4cr0ss_1ndia}`
  

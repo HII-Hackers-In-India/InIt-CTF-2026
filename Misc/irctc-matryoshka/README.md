@@ -6,3 +6,5 @@ Unfortunately, someone has tampered with your ticket. Your journey passes throug
 
 Follow the trail, recover your ticket, and claim your prize.
 
+Flag: InIt{j0urney_4cr0ss_1ndia}
+
