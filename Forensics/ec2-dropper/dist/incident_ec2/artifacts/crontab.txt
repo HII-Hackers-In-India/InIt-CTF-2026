@@ -1,0 +1,2 @@
+# /var/spool/cron/crontabs/ubuntu  (collected during IR)
+*/5 * * * * /usr/bin/python3 /opt/agent/vault.py >/dev/null 2>&1
