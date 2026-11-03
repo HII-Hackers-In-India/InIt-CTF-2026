@@ -6,7 +6,7 @@ services:
       MYSQL_DATABASE: ledgerlite
       MYSQL_USER: ledger
       MYSQL_PASSWORD: ledgerpass
-      FLAG: InIt{st0r3dN0tS4f3}
+      FLAG: InIt{s3c0nd_0rd3r_1nj3ct10n}
     volumes:
       - ./init:/docker-entrypoint-initdb.d:ro
       - dbdata:/var/lib/mysql
@@ -25,7 +25,7 @@ services:
       DB_USER: ledger
       DB_PASSWORD: ledgerpass
       DB_NAME: ledgerlite
-      FLAG: InIt{st0r3dN0tS4f3}
+      FLAG: InIt{s3c0nd_0rd3r_1nj3ct10n}
     ports:
       - "8082:5000"
     depends_on:

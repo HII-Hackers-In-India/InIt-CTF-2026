@@ -5,11 +5,11 @@ description: >
 
 difficulty: easy
 authors:
-- Abdullah Hamdan
+- gokong
 categories:
 - web
 flag_format_prefix: "InIt{"
-flags: "st0r3dN0tS4f3"
+flags: "s3c0nd_0rd3r_1nj3ct10n"
 service:
   type: website
   image: ./container

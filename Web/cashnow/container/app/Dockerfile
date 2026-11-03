@@ -26,7 +26,7 @@ COPY start.sh /start.sh
 RUN chmod +x /start.sh
 
 RUN mkdir -p /data/internal /data/private && \
-    printf 'VERIFICATION STATUS: APPROVED\nCASE-HI-2026-0917\nflag: InIt{ADeyjCMSdWeDtIex1aQMQ7ZxwN6z5iVs}\n' \
+    printf 'VERIFICATION STATUS: APPROVED\nCASE-HI-2026-0917\nflag: InIt{ssrf_pNgcrush_3numt00l0ng}\n' \
       > /data/internal/verification_status.txt && \
     chmod 644 /data/internal/verification_status.txt
 
