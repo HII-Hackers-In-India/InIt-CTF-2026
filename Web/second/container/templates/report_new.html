@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Build a report</h1>
+<div class="card" style="max-width:560px">
+  {% if error %}<div class="msg">{{ error }}</div>{% endif %}
+  <form method="post" action="/reports/new">
+    <label>Report title</label>
+    <input type="text" name="title" value="{{ title }}" maxlength="60"
+           placeholder="e.g. Quarterly summary" required>
+    <label>Sort expression</label>
+    <input type="text" name="sort_key" value="{{ sort_key }}" maxlength="100"
+           placeholder="e.g. created_at DESC">
+    <p style="font-size:13px;color:#6b7f92">Advanced: any ordering expression is accepted,
+       e.g. <code>amount</code>, <code>created_at DESC</code>, <code>status, amount</code>.</p>
+    <button class="btn" type="submit">Save report</button>
+  </form>
+</div>
+{% endblock %}

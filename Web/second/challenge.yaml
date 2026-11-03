@@ -1,0 +1,28 @@
+title: Second
+description: >
+  Just an easy challenge to warm up! Keep your invoices tidy —
+  and sort your reports however you like.
+
+difficulty: easy
+authors:
+- Abdullah Hamdan
+categories:
+- web
+flag_format_prefix: "InIt{"
+flags: "st0r3dN0tS4f3"
+service:
+  type: website
+  image: ./container
+  internal_port: 5000
+  external_port: 8082
+downloadable_files:
+- handout/handout.zip
+challenge_id: 394086fd-2995-4b59-8e9c-91c9460fdac8
+spec: 0.0.1
+human_metadata:
+  event_name: Init CTF
+  event_url: https://hackersinindia.com/init-ctf
+  score: 100
+custom:
+  publish: true
+  ctf_url: https://hackersinindia.com/init-ctf

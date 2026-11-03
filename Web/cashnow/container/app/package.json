@@ -1,0 +1,11 @@
+{
+  "name": "securekyc-portal",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "express": "^5.2.1",
+    "axios": "^1.7.7",
+    "ipaddr.js": "^2.2.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}

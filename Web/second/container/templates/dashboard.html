@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Dashboard</h1>
+<div class="card">
+  <p style="color:#55707f">Welcome back{{ ', ' + user['display_name'] if user['display_name'] else '' }}.</p>
+  <div class="stat"><b>{{ stats['total'] }}</b><span>invoices</span></div>
+  <div class="stat"><b>${{ '%.2f'|format(stats['volume']) }}</b><span>total volume</span></div>
+</div>
+<div class="card">
+  <h3 style="margin-top:0">Quick actions</h3>
+  <a class="btn" href="/invoices">Open invoice report</a>
+</div>
+{% endblock %}

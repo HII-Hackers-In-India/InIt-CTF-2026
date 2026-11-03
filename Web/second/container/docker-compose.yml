@@ -1,0 +1,37 @@
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: ledgerlite
+      MYSQL_USER: ledger
+      MYSQL_PASSWORD: ledgerpass
+      FLAG: InIt{st0r3dN0tS4f3}
+    volumes:
+      - ./init:/docker-entrypoint-initdb.d:ro
+      - dbdata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uledger", "-pledgerpass"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+  web:
+    build: .
+    environment:
+      SECRET_KEY: change-me-in-prod
+      DB_HOST: db
+      DB_USER: ledger
+      DB_PASSWORD: ledgerpass
+      DB_NAME: ledgerlite
+      FLAG: InIt{st0r3dN0tS4f3}
+    ports:
+      - "8082:5000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  dbdata:

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>{{ report['title'] }}</h1>
+<div class="card">
+  {% if error %}
+    <div class="msg">Report failed: {{ error }}</div>
+  {% endif %}
+  <p style="color:#55707f;font-size:14px">Ordering: <code>{{ report['sort_key'] }}</code> —
+     edit it from <a href="/reports">saved reports</a> by building a new one.</p>
+  <table>
+    <tr><th>ID</th><th>Label</th><th>Amount</th><th>Status</th><th>Created</th></tr>
+    {% for r in rows %}
+    <tr>
+      <td>{{ r['id'] }}</td>
+      <td>{{ r['label'] }}</td>
+      <td>${{ '%.2f'|format(r['amount']) }}</td>
+      <td>{{ r['status'] }}</td>
+      <td>{{ r['created_at'] }}</td>
+    </tr>
+    {% else %}
+    <tr><td colspan="5" style="color:#6b7f92">No invoices to show — add some on the
+        <a href="/invoices">invoices page</a> first.</td></tr>
+    {% endfor %}
+  </table>
+</div>
+{% endblock %}

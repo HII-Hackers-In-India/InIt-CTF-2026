@@ -1,0 +1,28 @@
+title: CashNow
+description: >
+  Need cash fast? You definitely should check our platform! Instant loan
+  verification, documents archived and encrypted — what could possibly go wrong?
+
+difficulty: medium
+authors:
+- Abdullah Hamdan
+categories:
+- web
+flag_format_prefix: "InIt{"
+flags: "ADeyjCMSdWeDtIex1aQMQ7ZxwN6z5iVs"
+service:
+  type: website
+  image: ./container
+  internal_port: 80
+  external_port: 8081
+downloadable_files:
+- handout/handout.zip
+challenge_id: 66fe0ad9-f934-44d8-92a0-14ad3812d9f5
+spec: 0.0.1
+human_metadata:
+  event_name: Init CTF
+  event_url: https://hackersinindia.com/init-ctf
+  score: 250
+custom:
+  publish: true
+  ctf_url: https://hackersinindia.com/init-ctf

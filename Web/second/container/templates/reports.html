@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Saved reports</h1>
+<div class="card">
+  <p style="margin-top:0;color:#55707f;font-size:14px">
+    A report is a saved view over your invoices. Run one to render it with
+    its own ordering, or <a href="/reports/new">build a new report</a>.
+  </p>
+  <table>
+    <tr><th>Title</th><th>Sort</th><th>Created</th><th></th></tr>
+    {% for r in rows %}
+    <tr>
+      <td>{{ r['title'] }}</td>
+      <td><code>{{ r['sort_key'] }}</code></td>
+      <td>{{ r['created_at'] }}</td>
+      <td><a class="btn" href="/reports/{{ r['id'] }}/run">Run</a></td>
+    </tr>
+    {% else %}
+    <tr><td colspan="4" style="color:#6b7f92">No saved reports yet.</td></tr>
+    {% endfor %}
+  </table>
+</div>
+{% endblock %}
